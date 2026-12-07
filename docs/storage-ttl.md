@@ -2,8 +2,8 @@
 
 How Soroban storage lifetimes work in this contract, which keys
 `extend_shipment_ttl` keeps alive, and what archival means for old shipments.
-Source of truth: `contracts/chainsetttle/src/lib.rs` and
-`contracts/chainsetttle/src/constants.rs`.
+Source of truth: `contracts/tradevera-contracts/src/lib.rs` and
+`contracts/tradevera-contracts/src/constants.rs`.
 
 ## TTL constants
 

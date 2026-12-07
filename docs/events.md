@@ -1,7 +1,7 @@
-# ChainSettle Events
+# TradeVera Events
 
-Every event the `ChainSettleContract` publishes with `env.events().publish`,
-audited against [`contracts/chainsetttle/src/lib.rs`](../contracts/chainsetttle/src/lib.rs),
+Every event the `TradeVeraContract` publishes with `env.events().publish`,
+audited against [`contracts/tradevera-contracts/src/lib.rs`](../contracts/tradevera-contracts/src/lib.rs),
 the source of truth. Function names below are the exact Rust function names.
 
 The contract emits two families of events:
@@ -19,7 +19,7 @@ apart by the first topic: canonical events always start with
 `Symbol("chainsettle")`.
 
 `test_every_published_topic_is_documented` in
-[`test_events_doc.rs`](../contracts/chainsetttle/src/test_events_doc.rs)
+[`test_events_doc.rs`](../contracts/tradevera-contracts/src/test_events_doc.rs)
 fails if a literal topic passed to `publish` is missing from this file.
 
 ## Conventions
@@ -116,7 +116,7 @@ and `cast_dispute_vote` (when a panel reaches a decision).
 |---|---|---|
 | `shipment_id` | `String` | The shipment identifier. |
 | `milestone_index` | `u32` | Index of the resolved milestone. |
-| `resolution` | `Symbol` | `"supplier"` if the disputed funds were released to the supplier, `"buyer"` if refunded/withheld from the supplier, `"split"` if `resolve_dispute_split` divided them by percentage (see [dispute-split-resolution.md](dispute-split-resolution.md)). |
+| `resolution` | `Symbol` | `"supplier"` if the disputed funds were released to the supplier, `"buyer"` if refunded/withheld from the supplier, `"split"` if `resolve_dispute_split` divided them by percentage. |
 | `resolver` | `Address` | The arbiter who resolved the dispute (for a timeout resolution, the shipment's designated arbiter). |
 | `to_vault` | `bool` | Additive (#746). `true` when buyer-side refunds for this shipment are credited to a vault balance instead of transferred (see `is_refund_to_vault`). |
 

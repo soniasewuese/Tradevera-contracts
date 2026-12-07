@@ -1,12 +1,12 @@
 # Testing Guide
 
-How the `chainsetttle` test suite is organized and how to add new tests.
-Source of truth: `contracts/chainsetttle/src/lib.rs` and the
-`contracts/chainsetttle/src/test_*.rs` modules.
+How the `tradevera-contracts` test suite is organized and how to add new tests.
+Source of truth: `contracts/tradevera-contracts/src/lib.rs` and the
+`contracts/tradevera-contracts/src/test_*.rs` modules.
 
 ## Module layout and registration
 
-- Unit tests live next to the contract in `contracts/chainsetttle/src/`,
+- Unit tests live next to the contract in `contracts/tradevera-contracts/src/`,
   one file per feature: `test_<feature>.rs` (for example
   `test_supplier_timeliness.rs`, `test_buyer_vault.rs`,
   `test_standing_orders.rs`).
@@ -16,8 +16,8 @@ Source of truth: `contracts/chainsetttle/src/lib.rs` and the
   `mod test_supplier_timeliness;`.
 - Each test file starts with `#![cfg(test)]` and `extern crate std;`, then
   `use super::*;` plus the fixtures it needs from `crate::test_common`.
-- Snapshot tests live outside the unit tree in `contracts/chainsetttle/tests/`
-  (`test_snapshots.rs`, `test_dispute_snapshots.rs`, `test_ttl_regression.rs`)
+- Snapshot tests live outside the unit tree in `contracts/tradevera-contracts/tests/`
+  (`test_snapshots.rs`, `test_ttl_regression.rs`)
   with expected outputs under `tests/snapshots/`.
 
 ## Shared fixtures (`test_common.rs`)
@@ -71,7 +71,7 @@ several you get only the last call's.
 
 ## Adding a new test module
 
-1. Create `contracts/chainsetttle/src/test_<feature>.rs` following the
+1. Create `contracts/tradevera-contracts/src/test_<feature>.rs` following the
    header pattern above.
 2. Register `mod test_<feature>;` in `lib.rs`.
 3. Cover the happy path, authorization failures (`#[should_panic(expected =

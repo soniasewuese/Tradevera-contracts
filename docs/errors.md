@@ -1,8 +1,8 @@
 # Error Catalogue
 
-The chainsettle contract reports failures by panicking with a string message. This document lists every distinct panic message raised by the contract, the function that raises it, and how an integrator can avoid or resolve it.
+The TradeVera contract reports failures by panicking with a string message. This document lists every distinct panic message raised by the contract, the function that raises it, and how an integrator can avoid or resolve it.
 
-Source of truth: `contracts/chainsettle/src/lib.rs`.
+Source of truth: `contracts/tradevera-contracts/src/lib.rs`.
 
 ## Initialization
 

@@ -1,6 +1,6 @@
 # Query and pagination API reference
 
-Read-only reference for every read-only `pub fn` in `contracts/chainsetttle/src/lib.rs`.
+Read-only reference for every read-only `pub fn` in `contracts/tradevera-contracts/src/lib.rs`.
 None of these functions require authorization and none mutate shipment state
 (`get_shipment` and a few siblings bump the *instance* TTL, which does not touch
 shipment data). For the full API including state-changing calls, see the doc
@@ -33,7 +33,7 @@ Paginated queries share one convention:
   `get_max_summary_batch` (`set_max_summary_batch` /
   `constants::DEFAULT_MAX_SUMMARY_BATCH` = 50 when unset).
 
-Page-size caps (`contracts/chainsetttle/src/constants.rs`):
+Page-size caps (`contracts/tradevera-contracts/src/constants.rs`):
 
 | Constant | Value | Gates |
 | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 This guide is for contract operators. Function names and authorization
 requirements below reflect the current implementation in
-[`lib.rs`](../contracts/chainsetttle/src/lib.rs). Every state-changing
+[`lib.rs`](../contracts/tradevera-contracts/src/lib.rs). Every state-changing
 protected administrative call requires the caller address to authorize the
 transaction; holding a role does not replace that signature. Read-only queries
 are permissionless, and `migrate` is a permissionless state-changing exception.
@@ -224,9 +224,9 @@ to review administrative activity.
 - `migrate` is permissionless in the current code.
 
 Relevant tests include
-[test_role_expiry.rs](../contracts/chainsetttle/src/test_role_expiry.rs),
-[test_operation_pause.rs](../contracts/chainsetttle/src/test_operation_pause.rs),
-[test_emergency_freeze.rs](../contracts/chainsetttle/src/test_emergency_freeze.rs),
-[test_upgrade_multisig.rs](../contracts/chainsetttle/src/test_upgrade_multisig.rs),
-[test_new_issues.rs](../contracts/chainsetttle/src/test_new_issues.rs), and
-[test_cancellation_reason.rs](../contracts/chainsetttle/src/test_cancellation_reason.rs).
+[test_role_expiry.rs](../contracts/tradevera-contracts/src/test_role_expiry.rs),
+[test_operation_pause.rs](../contracts/tradevera-contracts/src/test_operation_pause.rs),
+[test_emergency_freeze.rs](../contracts/tradevera-contracts/src/test_emergency_freeze.rs),
+[test_upgrade_multisig.rs](../contracts/tradevera-contracts/src/test_upgrade_multisig.rs),
+[test_new_issues.rs](../contracts/tradevera-contracts/src/test_new_issues.rs), and
+[test_cancellation_reason.rs](../contracts/tradevera-contracts/src/test_cancellation_reason.rs).
